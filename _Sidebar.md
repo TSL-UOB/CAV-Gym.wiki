@@ -1,4 +1,5 @@
 # CAV-Gym Wiki
-* Home
-* Scenarios
-* FAQ
+* [Home](Home)
+* [Getting started](Getting-started)
+* [Scenarios](Scenarios)
+* [FAQ](FAQ)
