@@ -1,4 +1,4 @@
-# Table of Contents
+# CAV-Gym Wiki
 * [Home](.)
 * [Getting started](Getting-started)
 * [Scenarios](Scenarios)
